@@ -1,0 +1,87 @@
+ATube - Third-party software notices
+====================================
+
+ATube is developed by Anthony Cadiente.
+ATube itself is Copyright (c) 2026 Anthony Cadiente. It is free to use, and the
+installer may be shared unchanged. It is provided "as is", without warranty of
+any kind.
+
+ATube includes the following third-party software. Each part is used under its
+own license, listed below.
+
+
+1. FFmpeg (ffmpeg.exe and ffprobe.exe)
+--------------------------------------
+Version 9.1, "full build" by Gyan Doshi (gyan.dev).
+License: GNU General Public License version 3 (GPLv3).
+Full license text: licenses\ffmpeg-LICENSE.txt
+Source code: https://ffmpeg.org/download.html
+Build information and scripts: https://www.gyan.dev/ffmpeg/builds/
+and https://github.com/GyanD/codexffmpeg
+ATube runs FFmpeg as a separate program and does not modify it.
+
+
+2. VLC media player engine (libVLC) - the "vlc" folder
+------------------------------------------------------
+Copied unmodified from an installation of VLC media player.
+License: libVLC and libVLCcore are under the GNU Lesser General Public License
+version 2.1 or later. Some plugins in the "plugins" folder are under the GNU
+General Public License version 2 or later.
+Full license text: licenses\vlc-COPYING.txt
+Source code: https://www.videolan.org/vlc/ and
+https://code.videolan.org/videolan/vlc
+ATube loads libVLC as a separate library. You may replace the files in the
+"vlc" folder with your own build of libVLC.
+
+
+3. python-vlc
+-------------
+License: GNU Lesser General Public License version 2.1 or later.
+Source code: https://github.com/oaubert/python-vlc
+
+
+4. wxPython and wxWidgets
+-------------------------
+License: wxWindows Library Licence, version 3.1.
+Project pages: https://wxpython.org and https://www.wxwidgets.org
+
+
+5. yt-dlp
+---------
+License: The Unlicense (public domain).
+Source code: https://github.com/yt-dlp/yt-dlp
+ATube can download a newer copy of yt-dlp from this project when you choose
+Tools, Update the downloader.
+
+
+6. NVDA Controller Client (nvdaControllerClient32.dll and
+   nvdaControllerClient64.dll)
+--------------------------------------------------------
+Copyright NV Access Limited.
+License: GNU Lesser General Public License version 2.1.
+Source code: https://github.com/nvaccess/nvda
+These files let ATube speak through the NVDA screen reader when NVDA is running.
+
+
+7. Python and PyInstaller
+-------------------------
+ATube is written in Python (Python Software Foundation License:
+https://docs.python.org/3/license.html) and packaged with PyInstaller
+(https://pyinstaller.org). PyInstaller is under the GNU General Public License
+version 2 with a special exception that allows programs it creates to be
+distributed under any license.
+
+
+8. Other Python libraries
+-------------------------
+The packaged program also contains other open-source Python libraries that
+yt-dlp uses, for example requests, urllib3, certifi, cryptography, brotli and
+mutagen. Each one is used under its own open-source license. Their project
+pages are on https://pypi.org.
+
+
+Responsible use
+---------------
+ATube downloads content only when you ask it to. Downloading may break the
+terms of the website or copyright law unless you have permission from the
+owner. You are responsible for how you use ATube.
